@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pedidai-api",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "set TESSDATA_PREFIX=C:\\Users\\deveps\\tessdata&& cd /d C:\\Users\\deveps\\Desktop\\Proyectos\\pedidai\\pedidai-api && .\\mvnw.cmd spring-boot:run -Dspring-boot.run.profiles=local"],
+      "port": 8085,
+      "url": "http://localhost:8085"
+    },
+    {
+      "name": "pedidai-app",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Users\\deveps\\Desktop\\Proyectos\\pedidai\\pedidai-app && npx ng serve --host 127.0.0.1"],
+      "port": 4200
+    },
+    {
+      "name": "orderflow-assistant",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Users\\deveps\\Desktop\\Proyectos\\orderflow\\assistant && node src/http-bridge.js"],
+      "port": 3201
+    }
+  ]
+}
